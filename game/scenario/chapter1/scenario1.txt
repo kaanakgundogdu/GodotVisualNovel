@@ -52,7 +52,7 @@ Hana: [color=gray]*sigh*[/color] You are always so spacey. Try to pay more atten
 @shake 20
 @show hana angry at left
 @animate hana shake strength=2
-Hana: [color=red]EXCUSE ME?![/color] What exactly is wrong with my clothes?!
+Hana: [color=red][jitter amp=2.5]EXCUSE ME?![/jitter][/color] What exactly is wrong with my clothes?!
 
 # id: 8
 @show mei smug at right
@@ -61,7 +61,7 @@ Mei: {speed=0.5}Honestly, her face right now says it all.{/speed}
 
 # id: 9
 @show hana angry at left
-Hana[jump height=40]: You have exactly [b]three seconds[/b] to run before I kick you!
+Hana[jump height=40]: You have exactly [b][bounce]three seconds[/bounce][/b] to run before I kick you!
 @jump 13
 
 # id: 10
@@ -134,7 +134,7 @@ Narrator: Inside, the fire painted the room in a warm, gentle glow.
 Hana: You know... today wasn't [i]completely[/i] awful.
 @sfx sfx_ui_item
 @show hana shocked at center
-Hana[bounce]: D-don't get the wrong idea! I just meant the weather was nice! And the snack was... acceptable!
+Hana[bounce]: [jitter]D-don't[/jitter] get the wrong idea! I just meant the weather was nice! And the snack was... [wave]acceptable![/wave]
 
 # id: 23
 @leave hana
