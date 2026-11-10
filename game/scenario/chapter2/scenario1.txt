@@ -15,6 +15,7 @@ Narrator: The bus comes in twenty minutes. I can get up now, or stay under the b
 
 - Get up right away. -> 2
 - Pull the blanket over your head. -> 3
+- Call Hana before the bus comes. -> 2 disabled_if hana_affection < 25 hint "Hana has to like you a bit more first."
 
 # id: 2
 Narrator: I got up before the thought could change my mind and dressed in the dark.
