@@ -88,6 +88,7 @@ Mei: Wow, you actually managed to calm her down. Impressive!
 @bg bg_cottage_ext_dawn
 @weather fog strength=0.4 fade=2
 @cg cg_cottage_fire_01
+@tts "Picture: the old cottage at dawn in a light fog, a fire glowing in its window."
 Narrator: We walked together along the path to the old cottage. The atmosphere was certainly something.
 
 # id: 14
